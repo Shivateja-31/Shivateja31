@@ -42,8 +42,6 @@ GitHub, VS Code, Postman
 📩 Automated Client Email Notification System  
 Built Python automation that sends real-time updates to clients
 
-## 🚀 Projects
-
 📢 AI Internship Alert Automation System  
 Developed a Python-based automation workflow that tracks internship opportunities and sends real-time email notifications automatically. Reduced manual searching effort through intelligent alert triggering.
 
